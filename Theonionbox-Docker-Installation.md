@@ -3,8 +3,8 @@
 First configure the password authentication using [tips_setup.py](https://github.com/ruped24/tor_ip_switcher) tool.
 
 **Dependencies:**
-* Dockerfile
-* theonionbox.cfg
+* [Dockerfile](https://github.com/ruped24/theonionbox/blob/master/Dockerfile)
+* [theonionbox.cfg](https://github.com/ruped24/theonionbox/blob/master/theonionbox.cfg)
 ***
 
 **Build image:**
