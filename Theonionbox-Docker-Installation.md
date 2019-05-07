@@ -16,6 +16,7 @@ First configure the password [authentication](https://github.com/ruped24/theonio
 `sudo docker run --network host -p 8080:8080 theonionbox`
 ***
 **Tested / Passed on:**
+
 Linux raspberrypi3 4.9.35-v7+ #1014 SMP Fri Jun 30 14:47:43 BST 2017 armv7l GNU/Linux
 
 Linux centos7 3.10.0-514.26.2.el7.x86_64 #1 SMP Tue Jul 4 15:04:05 UTC 2017 x86_64 GNU/Linux
