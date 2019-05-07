@@ -1,6 +1,7 @@
 ## Welcome to the theonionbox Docker Installation
 
-First configure the Password [Authentication](https://github.com/ruped24/theonionbox#password-authentication) 
+1. Start the tor service.
+1. Configure the Password [Authentication](https://github.com/ruped24/theonionbox#password-authentication) 
 and ControlPort using [tips_setup.py](https://github.com/ruped24/tor_ip_switcher#setup-controlport) tool.
 
 **Dependencies:**
