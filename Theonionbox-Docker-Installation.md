@@ -1,6 +1,6 @@
 ## Welcome to the theonionbox Docker Installation
 
-First configure the password [authentication](https://github.com/ruped24/theonionbox#password-authentication) using [tips_setup.py](https://github.com/ruped24/tor_ip_switcher) tool.
+First configure the password [authentication](https://github.com/ruped24/theonionbox#password-authentication) using [tips_setup.py](https://github.com/ruped24/tor_ip_switcher#setup-controlport) tool.
 
 **Dependencies:**
 * [Dockerfile](https://github.com/ruped24/theonionbox/blob/master/Dockerfile)
