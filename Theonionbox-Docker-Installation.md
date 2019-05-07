@@ -2,7 +2,7 @@
 
 1. Start the tor service.
 1. Configure the Password [Authentication](https://github.com/ruped24/theonionbox#password-authentication) 
-and ControlPort using the [tips_setup.py](https://github.com/ruped24/tor_ip_switcher#setup-controlport) tool.
+and [ControlPort](https://github.com/ruped24/theonionbox#controlport) using the [tips_setup.py](https://github.com/ruped24/tor_ip_switcher#setup-controlport) tool.
 
 **Dependencies:**
 * [Dockerfile](https://github.com/ruped24/theonionbox/blob/master/Dockerfile)
